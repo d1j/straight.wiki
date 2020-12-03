@@ -22,7 +22,7 @@ The essence of this game is that players are "calling" out poker hands which, th
 
 Player 1 received an Ace of Spades and they are making a "call" (Remember that Player 1 can only see their own cards. They have no idea what's in the hands of their opponents).
 
-![](./wiki/2.png "Player 1 makes the first call")
+![](https://github.com/d1j/straight/blob/master/wiki/description_rules/2.png "Player 1 makes the first call")
 
 Now let's say Player 1 tells that a "High card Ace" hand can be formed out of the dealt cards.  
 After that, the turn is passed clockwise on to Player 2.  
@@ -30,7 +30,7 @@ Player 2 is now to decide what they are going to do next.
 
 #### Player 2 is making a decision
 
-![](./wiki/3.png "Player 2 makes a choice")
+![](https://github.com/d1j/straight/blob/master/wiki/description_rules/3.png "Player 2 makes a choice")
 
 Player 2 received a King of clubs. Naturally, it forms a weaker High card than the currently called one (High card Ace). Player 2 has two options. They can:
   * **Call** a better hand which they think can be formed out of the dealt cards (Player 2 cannot call a hand of the same strength or weaker). Examples of a valid call would be "Pair of Nines", "Pair of Tens", ..., "Pair of Kings" and so on. **Important:** players can bluff and call out the hands they don't have.
@@ -38,7 +38,7 @@ Player 2 received a King of clubs. Naturally, it forms a weaker High card than t
 
 #### `Player 2 Calls` a "Pair of Kings"
  
-![](./wiki/4.png "Player 3 makes a choice")
+![](https://github.com/d1j/straight/blob/master/wiki/description_rules/4.png "Player 3 makes a choice")
 
 Player 3 received a 9 of Hearts. Player 3 has the same two options. They can:
 * **Call** a better hand than the current call - "Pair of Kings". 
@@ -56,7 +56,7 @@ If the currently called combination cannot be formed out of the dealt cards, the
 
 #### `Player 3 checks` a "Pair of Kings"
 
-![](./wiki/5.png "Player 3 checks a Pair of Kings")
+![](https://github.com/d1j/straight/blob/master/wiki/description_rules/5.png "Player 3 checks a Pair of Kings")
 
 Player 3 decided that they wanted to check if the currently called combination can be formed.  
 The cards are now open and it is clear that there are no 2 Kings on the table.  
@@ -70,7 +70,7 @@ The loser of the round must deal the cards for the next round.
 
 ### Start of the following round
 
-![](./wiki/6.png "Start of the following round")
+![](https://github.com/d1j/straight/blob/master/wiki/description_rules/6.png "Start of the following round")
 
 The following round will be started by Player 3 as they are the first player in turn after the dealer/loser.  
 

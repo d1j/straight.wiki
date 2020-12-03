@@ -6,11 +6,11 @@ A game I played with my friends during the highschool.
 
 *Straight from 10* (**SF10**) reminds me of poker with stripped elements. There are no chips, big/small blinds, there are no stakes. We only need a set of 24 cards (in the range from 9 to Ace) and 2 to 6 players to play this game. 
 
-When we first learned about the game, we didn't even know its name, or whether it was known amongst other people, so we had to name it. After playing a couple of games, we soon noticed that "*Straight from 10*" is usually where the fun begins.
+When we first learned about the game, we didn't even know its name, or whether it was known amongst other people, so we had to name it ourselves. After playing a couple of games, we soon noticed that "*Straight from 10*" is usually where the fun begins.
 
 #### Start of the game
 
-After shuffling the deck of 24 cards, each player is dealt a single card. Player can only see their own cards.
+After shuffling the deck of 24 cards, each player is dealt a single card. A player can only see their own cards.
 
 Based on how many players are playing, the game starts with the same amount of cards on the table.
 

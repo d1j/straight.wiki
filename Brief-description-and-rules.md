@@ -14,7 +14,7 @@ After shuffling the deck of 24 cards, each player is dealt a single card. A play
 
 Based on how many players are playing, the game starts with the same amount of cards on the table.
 
-![](./wiki/1.png "Start of the game")
+![](https://github.com/d1j/straight/blob/master/wiki/description_rules/1.png "Start of the game")
 
 The essence of this game is that players are "calling" out poker hands which, they think, can be formed out of the dealt cards.
 
